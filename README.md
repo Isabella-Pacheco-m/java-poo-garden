@@ -1,8 +1,8 @@
-# 🌷 Java POO Garden
+# Java POO Garden
 
 Una pequeña **tienda de plantas** de consola escrita en Java, hecha como ejercicio de **Programación Orientada a Objetos (POO)**. Compras plantas y macetas, riegas tus plantas, les asignas maceta y completas la info de las que vienen incompletas. También hay un panel de administrador para gestionar el stock.
 
-## ✨ Qué se puede hacer
+## Qué se puede hacer
 
 **Como cliente:**
 - Comprar plantas y macetas (cada una con su precio y stock).
@@ -17,7 +17,7 @@ Una pequeña **tienda de plantas** de consola escrita en Java, hecha como ejerci
 - Ver el stock de plantas y macetas.
 - Ajustar manualmente la cantidad o reabastecer.
 
-## 🧩 Conceptos de POO que se practican
+## Conceptos de POO que se practican
 
 - **Herencia y clases abstractas:** `Plant` es abstracta y cada especie (`Lavender`, `Cactus`, `Orchid`...) la extiende.
 - **Polimorfismo:** cada planta define su propio `growPlant()` y se clona con `newInstance()` (patrón *Prototype*).
@@ -25,7 +25,7 @@ Una pequeña **tienda de plantas** de consola escrita en Java, hecha como ejerci
 - **Identidad de objetos:** plantas y macetas tienen `id` propio para distinguir unidades individuales.
 - **Colecciones:** uso de `List`, `Map` y `Dictionary` para inventarios e historial de riego.
 
-## 📁 Estructura
+## Estructura
 
 ```
 src/
@@ -39,7 +39,7 @@ src/
 └── getYear.java       # Utilidad de fecha
 ```
 
-## ▶️ Cómo ejecutarlo
+## Cómo ejecutarlo
 
 Desde la carpeta `src/`:
 
@@ -50,7 +50,7 @@ java -cp out Main
 
 O simplemente abre el proyecto en IntelliJ IDEA y ejecuta `Main`.
 
-## 📝 Notas
+## Notas
 
 - Es un proyecto de aprendizaje, pensado para practicar POO en Java.
 - No hay persistencia: los usuarios y compras existen solo mientras el programa está abierto.
